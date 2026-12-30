@@ -4,7 +4,7 @@
 
 ## 开始使用
 
-1. 下载 [SpotifyBar.exe](https://github.com/fatguy0928/spotify-taskbar-public/releases/latest/download/SpotifyBar.exe)。版本记录见[发行页](https://github.com/fatguy0928/spotify-taskbar-public/releases)。
+1. 下载 [SpotifyBar.exe](https://github.com/fatguy0928/spotify-lyrics-taskbar/releases/latest/download/SpotifyBar.exe)。版本记录见[发行页](https://github.com/fatguy0928/spotify-lyrics-taskbar/releases)。
 2. 双击运行一次。程序会为当前 Windows 用户启用自动跟随。以后打开 Spotify 桌面客户端时，控制条会自动出现；完全退出 Spotify 后，控制条随之关闭。
 3. 在 Spotify 播放一首歌。桌面栏会读取 Windows 媒体会话中的封面、歌名和进度，鼠标停在文字上可查看完整信息。
 
